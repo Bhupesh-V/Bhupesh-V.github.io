@@ -869,3 +869,59 @@
   status: on_shelf
   format: digital
   recommended: false
+
+- title: Traumatized
+  author: Catherine Liu and Carson Welch
+  genre: Non-fiction
+  status: on_shelf
+  format: digital
+  recommended: false
+
+- title: Bitch
+  author: Lucy Cooke
+  genre: Science
+  status: on_shelf
+  format: digital
+  recommended: false
+
+- title: "The Cult of Statistical Significance: How the Standard Error Costs Us Jobs, Justice, and Lives"
+  author: Stephen T. Ziliak and Deirdre N. McCloskey
+  genre: Mathematics
+  status: on_shelf
+  format: digital
+  recommended: false
+
+- title: "Action (Stanford Encyclopedia of Philosophy)"
+  author: Juan S. Piñeros Glasscock and Sergio Tenenbaum
+  genre: Philosophy
+  status: on_shelf
+  format: digital
+  recommended: false
+
+- title: "Love in a F*cked-Up World"
+  author: Dean Spade
+  genre: Non-fiction
+  status: on_shelf
+  format: digital
+  recommended: false
+
+- title: "Philosophy Before the Greeks: The Pursuit of Truth in Ancient Babylonia"
+  author: Marc van de Mieroop
+  genre: Philosophy
+  status: on_shelf
+  format: digital
+  recommended: false
+
+- title: "What Is Structural Injustice?"
+  author: Jude Browne and Maeve McKeown
+  genre: Philosophy
+  status: on_shelf
+  format: digital
+  recommended: false
+
+- title: "Why I Am an Atheist?"
+  author: Bhagat Singh
+  genre: Non-fiction
+  status: on_shelf
+  format: digital
+  recommended: false
