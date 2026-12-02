@@ -925,3 +925,66 @@
   status: on_shelf
   format: digital
   recommended: false
+
+- title: "Annihilation of Caste: The Annotated Critical Edition"
+  author: B.R. Ambedkar
+  genre: Non-fiction
+  status: on_shelf
+  format: digital
+  recommended: false
+
+- title: "Che Guevara: A Revolutionary Life"
+  author: Jon Lee Anderson
+  genre: Non-fiction
+  status: on_shelf
+  format: digital
+  recommended: false
+
+- title: "Ignorance: A Global History"
+  author: Peter Burke
+  genre: History
+  status: on_shelf
+  format: digital
+  recommended: false
+
+- title: "Seeing Like a State: How Certain Schemes to Improve the Human Condition Have Failed"
+  author: James C. Scott
+  genre: Non-fiction
+  status: on_shelf
+  format: digital
+  recommended: false
+
+- title: The Hidden Life of Trees
+  author: Peter Wohlleben
+  genre: Science
+  status: on_shelf
+  format: digital
+  recommended: false
+
+- title: The Wisdom of Trees
+  author: Max Adams
+  genre: Science
+  status: on_shelf
+  format: digital
+  recommended: false
+
+- title: The Biology and Psychology of Moral Agency
+  author: William A. Rottschaefer
+  genre: Philosophy
+  status: on_shelf
+  format: digital
+  recommended: false
+
+- title: "What If We Get It Right?: Visions of Climate Futures"
+  author: Ayana Elizabeth Johnson
+  genre: Non-fiction
+  status: on_shelf
+  format: digital
+  recommended: false
+
+- title: "Secularism, Scepticism, and Atheism (Reconstructed Edition)"
+  author: George Jacob Holyoake and Charles Bradlaugh
+  genre: Philosophy
+  status: on_shelf
+  format: digital
+  recommended: false
