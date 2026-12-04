@@ -663,9 +663,13 @@
 - title: The Autobiography of MALCOLM-X
   author: Alex Haley
   genre: Autobiography
-  status: reading
+  status: read
   format: digital
-  recommended: false
+  recommended: true
+  thoughts: |
+    "Wow, what a life man! Malcom's struggles & experiences definitely added a dent on my perspectives, especially on religion and commune. I learned how to dance freely, what doing cocaine feels like, how prisons never reform people, among other things. 
+
+    One of my favorite scenes from the book, Once at a traffic stop, a white man asked whether he would mind shaking hands with a white man, Malcom said: "I dont mind shaking hands with human beings. Are you one?"
 
 - title: Lectures on Negative Dialectics
   author: Theodor Adorno
@@ -922,7 +926,7 @@
 - title: "Why I Am an Atheist?"
   author: Bhagat Singh
   genre: Non-fiction
-  status: on_shelf
+  status: read
   format: digital
   recommended: false
 
@@ -985,6 +989,6 @@
 - title: "Secularism, Scepticism, and Atheism (Reconstructed Edition)"
   author: George Jacob Holyoake and Charles Bradlaugh
   genre: Philosophy
-  status: on_shelf
+  status: reading
   format: digital
   recommended: false
