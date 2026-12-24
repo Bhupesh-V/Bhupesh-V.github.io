@@ -11,17 +11,13 @@
 #   author: required
 #   genre:  required — used for filtering (e.g. Fiction, Philosophy, Mathematics)
 
-- title: "The Accumulation of Waste: A Political Economy of Systemic Destruction"
-  author: Ali Kadri
-  genre: Non-fiction
-
 - title: Our Friends In Good Houses
   author: Rahul Pandita
   genre: Fiction
 
 - title: "For a Just Republic: The People of India and the State"
   author: Partha Chatterjee
-  genre: Non-fiction
+  genre: Politics
 
 - title: "Panarchy: Understanding Transformations in Human and Natural Systems"
   author: Lance H. Gunderson

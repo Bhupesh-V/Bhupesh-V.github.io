@@ -10,9 +10,18 @@
 #   title:       required
 #   author:      required
 #   genre:       required — used for filtering (e.g. Fiction, Technical, Science)
+#   year:        optional — year the book was first published. Powers the
+#                "Sort: Year" option on the Shelf tab. Books without it just
+#                sort to the end when sorting by year.
 #   status:      required — one of: on_shelf | reading | read
 #   format:      required — one of: physical | digital
 #   recommended: optional — true to flag as a recommended read
+#   queue:       optional — only meaningful on status: on_shelf books. A
+#                small integer giving this book's read-next order within its
+#                genre (1 = read first). Powers the "Up Next" stickies board
+#                on the Shelf tab. Leave unset for books with no particular
+#                order; numbers only need to be unique within a genre, not
+#                across the whole shelf.
 #   thoughts:    optional — personal notes on the book. Use `|` (not `>`) if
 #                you need more than one plain paragraph, so structure survives:
 #                  - a blank line starts a new paragraph
@@ -24,6 +33,7 @@
 - title: Code Complete 2
   author: Steve McConnell
   genre: Technical
+  year: 2004
   status: on_shelf
   format: physical
   recommended: false
@@ -31,6 +41,7 @@
 - title: Crafting Interpreters
   author: Robert Nystrom
   genre: Technical
+  year: 2021
   status: on_shelf
   format: physical
   recommended: false
@@ -38,6 +49,7 @@
 - title: Clean Coder
   author: Robert C. Martin
   genre: Technical
+  year: 2011
   status: read
   format: physical
   recommended: true
@@ -48,6 +60,7 @@
 - title: Clean Code
   author: Robert C. Martin
   genre: Technical
+  year: 2008
   status: read
   format: physical
   recommended: false
@@ -60,6 +73,7 @@
 - title: Orange Hangover
   author: Rahul Saini
   genre: Fiction
+  year: 2012
   status: read
   format: physical
   recommended: true
@@ -70,6 +84,7 @@
 - title: Wings of Fire
   author: A.P.J Abdul Kalam
   genre: Autobiography
+  year: 1999
   status: read
   format: physical
   recommended: true
@@ -77,6 +92,7 @@
 - title: 4 Idiots
   author: Sudhanshu Shekar
   genre: Fiction
+  year: 2014
   status: read
   format: physical
   recommended: true
@@ -84,6 +100,7 @@
 - title: The Secret
   author: Rhonda Byrne
   genre: Self-help
+  year: 2006
   status: read
   format: physical
   recommended: true
@@ -94,6 +111,7 @@
 - title: The ABC Murders
   author: Agatha Christie
   genre: Fiction
+  year: 1936
   status: read
   format: physical
   recommended: false
@@ -101,6 +119,7 @@
 - title: Live Before You Die
   author: Neeraj Rai
   genre: Self-help
+  year: 2022
   status: read
   format: physical
   recommended: false
@@ -112,6 +131,7 @@
 - title: The Evil Days
   author: Arya Narrayan
   genre: Fiction
+  year: 2018
   status: read
   format: physical
   recommended: true
@@ -122,6 +142,7 @@
 - title: Shards of Earth
   author: Adrian Tchaikovsky
   genre: Fiction
+  year: 2021
   status: on_shelf
   format: physical
   recommended: false
@@ -129,6 +150,7 @@
 - title: Me before you
   author: Jojo Moyes
   genre: Fiction
+  year: 2012
   status: on_shelf
   format: physical
   recommended: false
@@ -136,6 +158,7 @@
 - title: The Prophet Kahlil Gibran
   author: Kahlil Gibran
   genre: Philosophy
+  year: 1923
   status: read
   format: physical
   recommended: false
@@ -143,6 +166,7 @@
 - title: And The Mountains Echoed
   author: Khaled Hosseini
   genre: Fiction
+  year: 2013
   status: read
   format: physical
   recommended: false
@@ -150,6 +174,7 @@
 - title: The Kite Runner
   author: Khaled Hosseini
   genre: Fiction
+  year: 2003
   status: read
   format: physical
   recommended: false
@@ -157,6 +182,7 @@
 - title: A thousand splendid suns
   author: Khaled Hosseini
   genre: Fiction
+  year: 2007
   status: on_shelf
   format: physical
   recommended: false
@@ -164,6 +190,7 @@
 - title: 48 Creative Meditations That Will Enrich Your Life
   author: Ian Gawler
   genre: Self-help
+  year: 2013
   status: read
   format: physical
   recommended: true
@@ -172,6 +199,7 @@
 - title: The Evenings and the Mornings
   author: Ken Follett
   genre: Fiction
+  year: 2020
   status: reading
   format: physical
   recommended: false
@@ -179,6 +207,7 @@
 - title: The Grand Design
   author: Stephen Hawking
   genre: Science
+  year: 2010
   status: read
   format: physical
   recommended: true
@@ -190,6 +219,7 @@
 - title: Brief Answers to the Big Questions
   author: Stephen Hawking
   genre: Science
+  year: 2018
   status: read
   format: physical
   recommended: false
@@ -197,6 +227,7 @@
 - title: The Theory of Everything
   author: Stephen Hawking
   genre: Science
+  year: 2002
   status: read
   format: physical
   recommended: true
@@ -208,6 +239,7 @@
 - title: "Black Holes: The Reith Lectures"
   author: Stephen Hawking
   genre: Science
+  year: 2016
   status: read
   format: physical
   recommended: false
@@ -215,6 +247,7 @@
 - title: To Kill a Mockingbird
   author: Harper Lee
   genre: Fiction
+  year: 1960
   status: read
   format: physical
   recommended: false
@@ -225,6 +258,7 @@
 - title: How to Win Friends and Influence People
   author: Dale Carnegie
   genre: Self-help
+  year: 1936
   status: read
   format: physical
   recommended: false
@@ -235,6 +269,7 @@
 - title: The Story of My Life
   author: Helen Keller
   genre: Autobiography
+  year: 1903
   status: read
   format: physical
   recommended: true
@@ -242,6 +277,7 @@
 - title: The Psychology of Money
   author: Morgan Housel
   genre: Self-help
+  year: 2020
   status: read
   format: physical
   thoughts:
@@ -253,12 +289,14 @@
 - title: System Collapse
   author: Martha Wells
   genre: Fiction
+  year: 2023
   status: on_shelf
   format: physical
 
 - title: I am Gita
   author: Deep Trivedi
   genre: Philosophy
+  year: 2023
   status: read
   format: physical
   thoughts:
@@ -268,12 +306,14 @@
 - title: Exhalation
   author: Ted Chiang
   genre: Fiction
+  year: 2019
   status: read
   format: physical
 
 - title: Thinking in Systems
   author: Donella Meadows
   genre: Science
+  year: 2008
   status: read
   format: physical
   recommended: true
@@ -281,15 +321,19 @@
     My first read on systems thinking, gets the point across, had to read
     twice to get the full effect (please take notes if you choose to read this).
 
+    This is one of those books that has shifted my mind completely, I have a new understanding of how the world works.
+
 - title: STPA Handbook
   author: Nancy Leveson & John Thomas
   genre: Technical
+  year: 2018
   status: on_shelf
   format: physical
 
 - title: Psycho Cybernetics
   author: Maxwell Maltz
   genre: Self-help
+  year: 1960
   status: read
   format: physical
   thoughts:
@@ -303,18 +347,21 @@
 - title: Designing Data-Intensive Applications
   author: Martin Kleppmann
   genre: Technical
+  year: 2017
   status: on_shelf
   format: physical
 
 - title: "LIM: At the limits of reality"
   author: Sharadh Jaitra
   genre: Fiction
+  year: 2025
   status: read
   format: physical
 
 - title: Fermat's Last Theorem
   author: Simon Singh
   genre: Science
+  year: 1997
   status: read
   format: physical
   recommended: true
@@ -322,12 +369,14 @@
 - title: Overcoming Obsessive Compulsive Disorder
   author: David Veale & Rob Willson
   genre: Self-help
+  year: 2005
   status: read
   format: physical
 
 - title: The Making and Working of the Indian Constitution
   author: Shibani Kinkar Chaube
-  genre: Non-fiction
+  genre: Politics
+  year: 2009
   status: read
   format: physical
   thoughts:
@@ -339,18 +388,21 @@
 - title: The courage to be disliked
   author: Ichiro Kishimi & Fumitake Koga
   genre: Self-help
+  year: 2013
   status: read
   format: physical
 
 - title: Animal Farm
   author: George Orwell
   genre: Fiction
+  year: 1945
   status: read
   format: physical
 
 - title: The Castle
   author: Franz Kafka
   genre: Fiction
+  year: 1926
   status: read
   format: physical
   thoughts:
@@ -363,6 +415,7 @@
 - title: "1984"
   author: George Orwell
   genre: Fiction
+  year: 1949
   status: read
   format: physical
   recommended: true
@@ -377,20 +430,23 @@
 - title: Thinking, Fast and Slow
   author: Daniel Kahneman
   genre: Psychology
+  year: 2011
   status: on_shelf
   format: digital
   recommended: false
 
 - title: "Godel,Escher,Bach: An Eternal Golden Braid"
   author: Douglas Hofstadter
-  genre: Non-fiction
+  genre: Science
+  year: 1979
   status: on_shelf
   format: digital
   recommended: false
 
 - title: "Antifragile: Things That Gain from Disorder"
   author: Nassim Nicholas Taleb
-  genre: Non-fiction
+  genre: Philosophy
+  year: 2012
   status: on_shelf
   format: digital
   recommended: false
@@ -398,6 +454,7 @@
 - title: Letters from a Stoic
   author: Seneca
   genre: Philosophy
+  year: 1917
   status: on_shelf
   format: digital
   recommended: false
@@ -405,6 +462,7 @@
 - title: Finite and Infinite Games
   author: James P. Carse
   genre: Philosophy
+  year: 1986
   status: on_shelf
   format: digital
   recommended: false
@@ -412,6 +470,7 @@
 - title: "The Systems View of Life: A Unifying Vision"
   author: Fritjof Capra and Pier Luigi Luisi
   genre: Science
+  year: 2014
   status: on_shelf
   format: digital
   recommended: false
@@ -419,6 +478,7 @@
 - title: The Glass Bead Game
   author: Hermann Hesse
   genre: Fiction
+  year: 1943
   status: on_shelf
   format: digital
   recommended: false
@@ -426,20 +486,24 @@
 - title: The Power of Logic
   author: Frances Howard-Snyder, Daniel Howard-Snyder, and Ryan Wasserman
   genre: Philosophy
+  year: 1994
+  queue: 2
   status: on_shelf
   format: digital
   recommended: false
 
 - title: Thank you for Arguing
   author: Jay Heinrichs
-  genre: Non-fiction
+  genre: Self-help
+  year: 2007
   status: on_shelf
   format: digital
   recommended: false
 
 - title: "The will to change: Men, Masculinity, and Love"
   author: Bell Hooks
-  genre: Non-fiction
+  genre: Gender Studies
+  year: 2004
   status: on_shelf
   format: digital
   recommended: false
@@ -447,6 +511,7 @@
 - title: "The Archaeology of Mind: Neuroevolutionary Origins of Human Emotion"
   author: Jaak Panksepp and Lucy Biven
   genre: Psychology
+  year: 2012
   status: on_shelf
   format: digital
   recommended: false
@@ -454,6 +519,7 @@
 - title: "The Hidden Spring: A Journey to the Source of Consciousness"
   author: Mark Solms
   genre: Psychology
+  year: 2021
   status: on_shelf
   format: digital
   recommended: false
@@ -461,6 +527,7 @@
 - title: The count of Monte Cristo
   author: Alexandre Dumas
   genre: Fiction
+  year: 1844
   status: on_shelf
   format: digital
   recommended: false
@@ -468,13 +535,15 @@
 - title: The consolations of philosophy
   author: Alain de Botton
   genre: Philosophy
+  year: 2000
   status: on_shelf
   format: digital
   recommended: false
 
 - title: The ruin of Kasch
   author: Roberto Calasso
-  genre: Non-fiction
+  genre: Philosophy
+  year: 1983
   status: on_shelf
   format: digital
   recommended: false
@@ -482,6 +551,7 @@
 - title: Norwegian Wood
   author: Haruki Murakami
   genre: Fiction
+  year: 1987
   status: on_shelf
   format: digital
   recommended: false
@@ -489,6 +559,7 @@
 - title: Kafka on the shore
   author: Haruki Murakami
   genre: Fiction
+  year: 2002
   status: on_shelf
   format: digital
   recommended: false
@@ -496,6 +567,7 @@
 - title: Wind-up bird chronicle
   author: Haruki Murakami
   genre: Fiction
+  year: 1994
   status: on_shelf
   format: digital
   recommended: false
@@ -503,6 +575,7 @@
 - title: An Introduction to System Safety Engineering
   author: Nancy G. Leveson
   genre: Technical
+  year: 2023
   status: on_shelf
   format: digital
   recommended: false
@@ -510,6 +583,7 @@
 - title: Giovanni's Room
   author: James Baldwin
   genre: Fiction
+  year: 1956
   status: on_shelf
   format: digital
   recommended: false
@@ -517,13 +591,15 @@
 - title: Essays on Deleuze
   author: Daniel Smith
   genre: Philosophy
+  year: 2012
   status: on_shelf
   format: digital
   recommended: false
 
 - title: "The Sexual Politics of Meat: A Feminist-Vegetarian Critical Theory"
   author: Carol J. Adams
-  genre: Non-fiction
+  genre: Gender Studies
+  year: 1990
   status: on_shelf
   format: digital
   recommended: false
@@ -531,6 +607,7 @@
 - title: The Iliac Crest
   author: Cristina Rivera Garza
   genre: Fiction
+  year: 2017
   status: on_shelf
   format: digital
   recommended: false
@@ -540,6 +617,7 @@
     United States of America"
   author: Gerald Horne
   genre: History
+  year: 2014
   status: on_shelf
   format: digital
   recommended: false
@@ -547,6 +625,7 @@
 - title: The Grapes of Wrath
   author: John Steinbeck
   genre: Fiction
+  year: 1939
   status: on_shelf
   format: digital
   recommended: false
@@ -554,6 +633,7 @@
 - title: Simulacra and Simulation
   author: Jean Baudrillard
   genre: Philosophy
+  year: 1981
   status: on_shelf
   format: digital
   recommended: false
@@ -563,6 +643,7 @@
     algebra)"
   author: Barbara Oakley
   genre: Self-help
+  year: 2014
   status: on_shelf
   format: digital
   recommended: false
@@ -570,6 +651,7 @@
 - title: "The Joy of X: A Guided Tour of Math, from One to Infinity"
   author: Steven Strogatz
   genre: Mathematics
+  year: 2012
   status: on_shelf
   format: digital
   recommended: false
@@ -577,6 +659,7 @@
 - title: "Infinite Powers: How Calculus Reveals the Secrets of the Universe"
   author: Steven Strogatz
   genre: Mathematics
+  year: 2019
   status: on_shelf
   format: digital
   recommended: false
@@ -584,6 +667,7 @@
 - title: "Illuminations: Essays and Reflections"
   author: Walter Benjamin
   genre: Philosophy
+  year: 1968
   status: on_shelf
   format: digital
   recommended: false
@@ -591,20 +675,23 @@
 - title: One Dimensional Man
   author: Herbert Marcuse
   genre: Philosophy
+  year: 1964
   status: on_shelf
   format: digital
   recommended: false
 
 - title: "The Great Derangement: Climate Change and the Unthinkable"
   author: Amitav Ghosh
-  genre: Non-fiction
+  genre: Climate
+  year: 2016
   status: on_shelf
   format: digital
   recommended: false
 
 - title: On Critical Pedagogy
   author: Henry A. Giroux
-  genre: Non-fiction
+  genre: Education
+  year: 2011
   status: on_shelf
   format: digital
   recommended: false
@@ -612,13 +699,15 @@
 - title: Psychology of Intelligence Analysis
   author: Richards Heuer
   genre: Psychology
+  year: 1999
   status: on_shelf
   format: digital
   recommended: false
 
 - title: Orientalism
   author: Edward Said
-  genre: Non-fiction
+  genre: Philosophy
+  year: 1978
   status: on_shelf
   format: digital
   recommended: false
@@ -626,6 +715,7 @@
 - title: East of Eden
   author: John Steinbeck
   genre: Fiction
+  year: 1952
   status: on_shelf
   format: digital
   recommended: false
@@ -633,6 +723,7 @@
 - title: "Ordinary Men: Reserve Police Battalion 101 and the Final Solution in Poland"
   author: Christopher R. Browning
   genre: History
+  year: 1992
   status: on_shelf
   format: digital
   recommended: false
@@ -640,6 +731,7 @@
 - title: Letters to a Young Mathematician
   author: Ian Stewart
   genre: Mathematics
+  year: 2006
   status: on_shelf
   format: digital
   recommended: false
@@ -647,6 +739,7 @@
 - title: "How Not to Be Wrong: The Power of Mathematical Thinking"
   author: Jordan Ellenberg
   genre: Mathematics
+  year: 2014
   status: on_shelf
   format: digital
   recommended: false
@@ -656,6 +749,7 @@
     Function"
   author: Brian Walker and David Salt
   genre: Science
+  year: 2012
   status: on_shelf
   format: digital
   recommended: false
@@ -663,6 +757,7 @@
 - title: The Autobiography of MALCOLM-X
   author: Alex Haley
   genre: Autobiography
+  year: 1965
   status: read
   format: digital
   recommended: true
@@ -674,6 +769,7 @@
 - title: Lectures on Negative Dialectics
   author: Theodor Adorno
   genre: Philosophy
+  year: 2008
   status: on_shelf
   format: digital
   recommended: false
@@ -681,6 +777,7 @@
 - title: Drawing on the right side of the brain
   author: Betty Edwards
   genre: Self-help
+  year: 1979
   status: on_shelf
   format: digital
   recommended: false
@@ -688,6 +785,7 @@
 - title: The Elements of Moral Philosophy
   author: James Rachels and Stuart Rachels
   genre: Philosophy
+  year: 2022
   status: on_shelf
   format: digital
   recommended: false
@@ -695,6 +793,7 @@
 - title: "Justice: What's the Right Thing to Do?"
   author: Michael Sandel
   genre: Philosophy
+  year: 2009
   status: on_shelf
   format: digital
   recommended: false
@@ -702,27 +801,31 @@
 - title: The Dispossessed
   author: Ursula K. Le Guin
   genre: Fiction
+  year: 1974
   status: on_shelf
   format: digital
   recommended: false
 
 - title: The Evolution of Cooperation
   author: Robert Axelrod
-  genre: Non-fiction
+  genre: Economics
+  year: 1984
   status: on_shelf
   format: digital
   recommended: false
 
 - title: "Speed & Scale: An Action Plan for Solving Our Climate Crisis Now"
   author: John Doerr
-  genre: Non-fiction
+  genre: Climate
+  year: 2021
   status: on_shelf
   format: digital
   recommended: false
 
 - title: The Dictator's Handbook
   author: Bruce Bueno de Mesquita and Alastair Smith
-  genre: Non-fiction
+  genre: Politics
+  year: 2011
   status: on_shelf
   format: digital
   recommended: false
@@ -730,6 +833,7 @@
 - title: Intention
   author: G. E. M. Anscombe
   genre: Philosophy
+  year: 1957
   status: on_shelf
   format: digital
   recommended: false
@@ -737,6 +841,7 @@
 - title: Ethics and the Limits of Philosophy
   author: Bernard Williams
   genre: Philosophy
+  year: 1985
   status: on_shelf
   format: digital
   recommended: false
@@ -744,6 +849,7 @@
 - title: "The Power Paradox: How We Gain and Lose Influence"
   author: Dacher Keltner
   genre: Psychology
+  year: 2016
   status: on_shelf
   format: digital
   recommended: false
@@ -751,34 +857,39 @@
 - title: "Continental Philosophy: A Contemporary Introduction"
   author: Andrew Cutrofello
   genre: Philosophy
+  year: 2005
   status: on_shelf
   format: digital
   recommended: false
 
 - title: The Design of Everyday Things
   author: Don Norman
-  genre: Non-fiction
+  genre: Technical
+  year: 2013
   status: on_shelf
   format: digital
   recommended: false
 
 - title: The Surprising Power of Liberating Structures
   author: Henri Lipmanowicz and Keith McCandless
-  genre: Non-fiction
+  genre: Self-help
+  year: 2014
   status: on_shelf
   format: digital
   recommended: false
 
 - title: A Swim in a Pond in the Rain
   author: George Saunders
-  genre: Non-fiction
+  genre: Literary Criticism
+  year: 2021
   status: on_shelf
   format: digital
   recommended: false
 
 - title: Dependency Theories in Latin America
   author: Andre Magnelli, Felipe Maia and Paulo Henrique Martins
-  genre: Non-fiction
+  genre: Economics
+  year: 2025
   status: on_shelf
   format: digital
   recommended: false
@@ -786,13 +897,15 @@
 - title: "Entangled Life: How Fungi Make Our Worlds, Change Our Minds & Shape Our Futures"
   author: Merlin Sheldrake
   genre: Science
+  year: 2020
   status: on_shelf
   format: digital
   recommended: false
 
 - title: How Fiction Works
   author: James Wood
-  genre: Non-fiction
+  genre: Literary Criticism
+  year: 2008
   status: on_shelf
   format: digital
   recommended: false
@@ -800,34 +913,39 @@
 - title: Learning Systems Thinking
   author: Diana Montalion
   genre: Technical
+  year: 2024
   status: on_shelf
   format: digital
   recommended: false
 
 - title: Manifesto of the Communist Party
   author: Karl Marx and Friedrich Engels
-  genre: Non-fiction
+  genre: Politics
+  year: 1848
   status: on_shelf
   format: digital
   recommended: false
 
 - title: Pedagogy of the Oppressed
   author: Paulo Freire
-  genre: Non-fiction
-  status: on_shelf
+  genre: Education
+  year: 1968
+  status: reading
   format: digital
   recommended: false
 
 - title: The Black Jacobins
   author: C. L. R. James
   genre: History
+  year: 1938
   status: on_shelf
   format: digital
   recommended: false
 
 - title: The Sense of Style
   author: Steven Pinker
-  genre: Non-fiction
+  genre: Psychology
+  year: 2014
   status: on_shelf
   format: digital
   recommended: false
@@ -835,20 +953,23 @@
 - title: The Systems Bible
   author: John Gall
   genre: Science
+  year: 2002
   status: on_shelf
   format: digital
   recommended: false
 
 - title: The Strategy of Conflict
   author: Thomas C. Schelling
-  genre: Non-fiction
+  genre: Economics
+  year: 1960
   status: on_shelf
   format: digital
   recommended: false
 
 - title: "The Joy of Game Theory: An Introduction to Strategic Thinking"
   author: Presh Talwalkar
-  genre: Non-fiction
+  genre: Mathematics
+  year: 2014
   status: on_shelf
   format: digital
   recommended: false
@@ -856,6 +977,7 @@
 - title: Meditations
   author: Marcus Aurelius
   genre: Philosophy
+  year: 2006
   status: on_shelf
   format: digital
   recommended: false
@@ -863,6 +985,7 @@
 - title: Engineering a Safer World
   author: Nancy G. Leveson
   genre: Technical
+  year: 2011
   status: on_shelf
   format: digital
   recommended: false
@@ -870,13 +993,15 @@
 - title: "Easy Spanish Step-by-Step: Mastering High-Frequency Grammar"
   author: Barbara Bregstein
   genre: Self-help
+  year: 2005
   status: on_shelf
   format: digital
   recommended: false
 
 - title: Traumatized
   author: Catherine Liu and Carson Welch
-  genre: Non-fiction
+  genre: Politics
+  year: 2026
   status: on_shelf
   format: digital
   recommended: false
@@ -884,6 +1009,7 @@
 - title: Bitch
   author: Lucy Cooke
   genre: Science
+  year: 2022
   status: on_shelf
   format: digital
   recommended: false
@@ -891,6 +1017,7 @@
 - title: "The Cult of Statistical Significance: How the Standard Error Costs Us Jobs, Justice, and Lives"
   author: Stephen T. Ziliak and Deirdre N. McCloskey
   genre: Mathematics
+  year: 2008
   status: on_shelf
   format: digital
   recommended: false
@@ -898,13 +1025,15 @@
 - title: "Action (Stanford Encyclopedia of Philosophy)"
   author: Juan S. Piñeros Glasscock and Sergio Tenenbaum
   genre: Philosophy
+  year: 2023
   status: on_shelf
   format: digital
   recommended: false
 
 - title: "Love in a F*cked-Up World"
   author: Dean Spade
-  genre: Non-fiction
+  genre: Self-help
+  year: 2025
   status: on_shelf
   format: digital
   recommended: false
@@ -912,6 +1041,7 @@
 - title: "Philosophy Before the Greeks: The Pursuit of Truth in Ancient Babylonia"
   author: Marc van de Mieroop
   genre: Philosophy
+  year: 2017
   status: on_shelf
   format: digital
   recommended: false
@@ -919,27 +1049,31 @@
 - title: "What Is Structural Injustice?"
   author: Jude Browne and Maeve McKeown
   genre: Philosophy
+  year: 2024
   status: on_shelf
   format: digital
   recommended: false
 
 - title: "Why I Am an Atheist?"
   author: Bhagat Singh
-  genre: Non-fiction
+  genre: Politics
+  year: 1930
   status: read
   format: digital
   recommended: false
 
 - title: "Annihilation of Caste: The Annotated Critical Edition"
   author: B.R. Ambedkar
-  genre: Non-fiction
+  genre: Politics
+  year: 2014
   status: on_shelf
   format: digital
   recommended: false
 
 - title: "Che Guevara: A Revolutionary Life"
   author: Jon Lee Anderson
-  genre: Non-fiction
+  genre: History
+  year: 1997
   status: on_shelf
   format: digital
   recommended: false
@@ -947,13 +1081,15 @@
 - title: "Ignorance: A Global History"
   author: Peter Burke
   genre: History
+  year: 2023
   status: on_shelf
   format: digital
   recommended: false
 
 - title: "Seeing Like a State: How Certain Schemes to Improve the Human Condition Have Failed"
   author: James C. Scott
-  genre: Non-fiction
+  genre: Politics
+  year: 1998
   status: on_shelf
   format: digital
   recommended: false
@@ -961,6 +1097,7 @@
 - title: The Hidden Life of Trees
   author: Peter Wohlleben
   genre: Science
+  year: 2016
   status: on_shelf
   format: digital
   recommended: false
@@ -968,6 +1105,7 @@
 - title: The Wisdom of Trees
   author: Max Adams
   genre: Science
+  year: 2014
   status: on_shelf
   format: digital
   recommended: false
@@ -975,13 +1113,15 @@
 - title: The Biology and Psychology of Moral Agency
   author: William A. Rottschaefer
   genre: Philosophy
+  year: 1998
   status: on_shelf
   format: digital
   recommended: false
 
 - title: "What If We Get It Right?: Visions of Climate Futures"
   author: Ayana Elizabeth Johnson
-  genre: Non-fiction
+  genre: Climate
+  year: 2024
   status: on_shelf
   format: digital
   recommended: false
@@ -989,6 +1129,202 @@
 - title: "Secularism, Scepticism, and Atheism (Reconstructed Edition)"
   author: George Jacob Holyoake and Charles Bradlaugh
   genre: Philosophy
-  status: reading
+  year: 1870
+  status: read
+  format: digital
+  recommended: false
+
+- title: "Madrigal's Magic Key to Spanish: A Creative and Proven Approach"
+  author: Margarita Madrigal and Andy Warhol
+  genre: Self-help
+  year: 2001
+  status: on_shelf
+  format: digital
+  recommended: false
+
+- title: "The Climate Crisis: South African and Global Democratic Eco-Socialist Alternatives"
+  author: Vishwas Satgar
+  genre: Climate
+  year: 2023
+  status: on_shelf
+  format: digital
+  recommended: false
+
+- title: Lenin for Beginners
+  author: Richard Appignanesi
+  genre: Politics
+  year: 1978
+  status: on_shelf
+  format: digital
+  recommended: false
+
+- title: "Man for Himself: An Inquiry Into the Psychology of Ethics"
+  author: Erich Fromm
+  genre: Philosophy
+  year: 1947
+  status: on_shelf
+  format: digital
+  recommended: false
+
+- title: Open Veins of Latin America
+  author: Eduardo Galeano
+  genre: Economics
+  year: 1971
+  status: on_shelf
+  format: digital
+  recommended: false
+
+- title: Bolo'bolo
+  author: P.M.
+  genre: Politics
+  year: 1983
+  status: on_shelf
+  format: digital
+  recommended: false
+
+- title: "The ONE Thing: The Surprisingly Simple Truth Behind Extraordinary Results"
+  author: Gary Keller and Jay Papasan
+  genre: Self-help
+  year: 2013
+  status: on_shelf
+  format: digital
+  recommended: false
+
+- title: The Shortest History of Economics
+  author: Andrew Leigh
+  genre: Economics
+  year: 2024
+  status: on_shelf
+  format: digital
+  recommended: false
+
+- title: The Wretched of the Earth
+  author: Frantz Fanon
+  genre: Politics
+  year: 1961
+  status: on_shelf
+  format: digital
+  recommended: false
+
+- title: "The Accumulation of Waste: A Political Economy of Systemic Destruction"
+  author: Ali Kadri
+  genre: Economics
+  year: 2023
+  status: on_shelf
+  format: digital
+  recommended: false
+
+- title: "The Constitution of India [As on 10th September, 2026]"
+  author: Government of India, Ministry of Law and Justice, Legislative Department
+  genre: Politics
+  year: 2026
+  status: on_shelf
+  format: digital
+  recommended: false
+
+- title: "How to Prove It: A Structured Approach"
+  author: Daniel J. Velleman
+  genre: Mathematics
+  year: 2019
+  status: on_shelf
+  format: digital
+  recommended: false
+
+- title: Moral Relativism and Moral Objectivity
+  author: Gilbert Harman and Judith Jarvis Thomson
+  genre: Philosophy
+  year: 1996
+  queue: 12
+  status: on_shelf
+  format: digital
+  recommended: false
+
+- title: Nihilism
+  author: Nolen Gertz
+  genre: Philosophy
+  year: 2019
+  queue: 5
+  status: on_shelf
+  format: digital
+  recommended: false
+
+- title: On Certainty
+  author: Ludwig Wittgenstein
+  genre: Philosophy
+  year: 1969
+  queue: 15
+  status: on_shelf
+  format: digital
+  recommended: false
+
+- title: On Philosophical Style
+  author: Brand Blanshard
+  genre: Philosophy
+  year: 1969
+  queue: 1
+  status: on_shelf
+  format: digital
+  recommended: false
+
+- title: Philosophy and Social Hope
+  author: Richard Rorty
+  genre: Philosophy
+  year: 1999
+  queue: 8
+  status: on_shelf
+  format: digital
+  recommended: false
+
+- title: The Art of Happiness
+  author: Epicurus
+  genre: Philosophy
+  year: 2012
+  queue: 4
+  status: on_shelf
+  format: digital
+  recommended: false
+
+- title: The Birth of Tragedy
+  author: Friedrich Nietzsche
+  genre: Philosophy
+  year: 1872
+  queue: 13
+  status: on_shelf
+  format: digital
+  recommended: false
+
+- title: The Last Days of Socrates
+  author: Plato
+  genre: Philosophy
+  year: 2010
+  queue: 9
+  status: on_shelf
+  format: digital
+  recommended: false
+
+- title: The Life You Can Save
+  author: Peter Singer
+  genre: Philosophy
+  year: 2009
+  queue: 7
+  status: on_shelf
+  format: digital
+  recommended: false
+
+- title: The Need for Roots
+  author: Simone Weil
+  genre: Philosophy
+  year: 2021
+  queue: 11
+  status: on_shelf
+  format: digital
+  recommended: false
+
+- title: "The Sacred and the Profane: The Nature of Religion"
+  author: Mircea Eliade
+  genre: Philosophy
+  year: 1959
+  queue: 10
+  status: on_shelf
   format: digital
   recommended: false

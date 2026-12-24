@@ -1269,6 +1269,22 @@ input[type=email] {
   font-size: 14px;
 }
 
+.sort-field-select {
+  border: 1px solid $lightGray;
+  border-radius: 4px;
+  padding: 2px 6px;
+  font-size: 13px;
+  font-family: $activeFont;
+  color: $gray;
+  background: transparent;
+  cursor: pointer;
+
+  &:focus {
+    outline: none;
+    border-color: $darkGray;
+  }
+}
+
 .sort-arrow {
   display: inline-block;
   transform: rotate(90deg);
@@ -1516,6 +1532,53 @@ input[type=email] {
   padding: 15px;
   border: 1px solid $lightGray;
   border-radius: 6px;
+}
+
+#shelf-stickies-section {
+  margin: 0 0 20px;
+}
+
+.stickies-heading {
+  margin: 0 0 10px;
+  font-size: 15px;
+}
+
+.sticky-row {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  overflow-x: auto;
+  padding-bottom: 4px;
+}
+
+.sticky-note {
+  flex: 0 0 auto;
+  width: 160px;
+  background: rgba(255, 234, 24, 0.25);
+  border: 1px solid $black;
+  border-radius: 2px;
+  padding: 10px 12px;
+  box-shadow: 1px 2px 4px 0px black;
+}
+
+.sticky-index {
+  display: block;
+  font-size: 11px;
+  font-weight: bold;
+  color: $gray;
+  margin-bottom: 4px;
+}
+
+.sticky-title {
+  font-size: 14px;
+  font-weight: bold;
+  line-height: 1.3;
+}
+
+.sticky-author {
+  margin-top: 4px;
+  font-size: 12px;
+  color: $gray;
 }
 
 .book-card {

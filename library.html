@@ -27,9 +27,18 @@ permalink: /library/
     </div>
   </div>
 
+  <div id="shelf-stickies-section" hidden>
+    <h3 class="stickies-heading" id="shelf-stickies-heading"></h3>
+    <div id="shelf-stickies"></div>
+  </div>
+
   <div id="shelf-results-count" class="results-count">
     <span id="shelf-results-count-text"></span>
     <span class="dot">·</span>
+    <select id="shelf-sort-field" class="sort-field-select">
+      <option value="title">Sort: Title</option>
+      <option value="year">Sort: Year</option>
+    </select>
     <button type="button" id="shelf-sort-toggle" class="text-btn"></button>
     <span class="filter-actions" style="display:none;">
       <span class="dot">·</span>

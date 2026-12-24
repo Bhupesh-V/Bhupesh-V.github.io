@@ -67,6 +67,7 @@
   var selectedShelfGenre = restoreGenre(urlParams.get("genre"), shelfGenres);
   var selectedWishlistGenre = restoreGenre(urlParams.get("wgenre"), wishlistGenres);
   var activeTab = urlParams.get("tab") === "wishlist" ? "wishlist" : "shelf";
+  var sortField = urlParams.get("sortBy") === "year" ? "year" : "title";
   var sortOrder = urlParams.get("sort") === "desc" ? "desc" : "asc";
   var shelfQuery = (urlParams.get("q") || "").toLowerCase();
   var wishlistQuery = (urlParams.get("wq") || "").toLowerCase();
@@ -85,6 +86,7 @@
     if (selectedWishlistGenre !== "all") {
       params.set("wgenre", selectedWishlistGenre.toLowerCase());
     }
+    if (sortField !== "title") params.set("sortBy", sortField);
     if (sortOrder !== "asc") params.set("sort", sortOrder);
     if (shelfQuery) params.set("q", shelfQuery);
     if (wishlistQuery) params.set("wq", wishlistQuery);
@@ -119,6 +121,67 @@
     scroller.className = "chip-scroll";
     chips.forEach(function (chip) { scroller.appendChild(chip); });
     wrap.appendChild(scroller);
+  }
+
+  // --- Up Next stickies ---
+
+  // Groups on_shelf books that carry a `queue` number by genre, sorted by
+  // that number within each genre. Books without a queue number sit out —
+  // this board is only for titles with a deliberate read-next order.
+  function stickiesByGenre() {
+    var byGenre = {};
+    SHELF.forEach(function (book) {
+      if (book.status !== "on_shelf" || !book.queue) return;
+      (byGenre[book.genre] = byGenre[book.genre] || []).push(book);
+    });
+    Object.keys(byGenre).forEach(function (genre) {
+      byGenre[genre].sort(function (a, b) { return a.queue - b.queue; });
+    });
+    return byGenre;
+  }
+
+  function stickyNote(book) {
+    var note = document.createElement("div");
+    note.className = "sticky-note";
+
+    var index = document.createElement("span");
+    index.className = "sticky-index";
+    index.textContent = "#" + book.queue;
+    note.appendChild(index);
+
+    var title = document.createElement("div");
+    title.className = "sticky-title";
+    title.textContent = book.title;
+    note.appendChild(title);
+
+    var author = document.createElement("div");
+    author.className = "sticky-author";
+    author.textContent = book.author;
+    note.appendChild(author);
+
+    return note;
+  }
+
+  // Only shows once a specific genre is picked — there's no point surfacing
+  // a read-next order across genres the user hasn't committed to browsing.
+  function renderStickies() {
+    var section = document.getElementById("shelf-stickies-section");
+    var container = document.getElementById("shelf-stickies");
+    container.innerHTML = "";
+
+    var books = selectedShelfGenre === "all" ? null : stickiesByGenre()[selectedShelfGenre];
+    if (!books || !books.length) {
+      section.hidden = true;
+      return;
+    }
+
+    section.hidden = false;
+    document.getElementById("shelf-stickies-heading").textContent = "📌 Up Next in " + selectedShelfGenre;
+
+    var row = document.createElement("div");
+    row.className = "sticky-row";
+    books.forEach(function (book) { row.appendChild(stickyNote(book)); });
+    container.appendChild(row);
   }
 
   // --- Shelf ---
@@ -180,15 +243,31 @@
     populateShelfGenreSelect();
   }
 
+  // Books without a year sort to the end regardless of direction, rather
+  // than clustering at whichever end "undefined - number" would put them.
+  function yearCompare(a, b) {
+    if (a.year == null && b.year == null) return 0;
+    if (a.year == null) return 1;
+    if (b.year == null) return -1;
+    var cmp = a.year - b.year;
+    return sortOrder === "desc" ? -cmp : cmp;
+  }
+
   function sortShelf(items) {
     return items.slice().sort(function (a, b) {
       var statusCmp = STATUS_ORDER.indexOf(a.status) - STATUS_ORDER.indexOf(b.status);
       if (statusCmp !== 0) return statusCmp;
 
       // Recommended books float to the top of their status group regardless
-      // of title sort direction.
+      // of sort field/direction.
       var recommendedCmp = (b.recommended ? 1 : 0) - (a.recommended ? 1 : 0);
       if (recommendedCmp !== 0) return recommendedCmp;
+
+      if (sortField === "year") {
+        var yearCmp = yearCompare(a, b);
+        if (yearCmp !== 0) return yearCmp;
+        return a.title.localeCompare(b.title);
+      }
 
       var titleCmp = a.title.localeCompare(b.title);
       return sortOrder === "desc" ? -titleCmp : titleCmp;
@@ -210,7 +289,8 @@
 
     var meta = STATUS_META[book.status];
     var formatInfo = book.format && FORMAT_META[book.format];
-    var badgeText = meta.emoji + " " + meta.label + (formatInfo ? " · " + formatInfo.label : "");
+    var badgeText = meta.emoji + " " + meta.label + (formatInfo ? " · " + formatInfo.label : "") +
+      (book.year ? " · " + book.year : "");
 
     var badge = document.createElement("span");
     badge.className = "book-status-badge";
@@ -256,14 +336,19 @@
 
   function renderShelf() {
     renderShelfFilters();
+    renderStickies();
     updateUrl();
 
     document.querySelector("#shelf-app .filter-actions").style.display =
       (selectedStatuses.size > 0 || selectedShelfGenre !== "all" || shelfQuery) ? "inline-flex" : "none";
 
+    document.getElementById("shelf-sort-field").value = sortField;
+
+    var sortLabel = sortField === "year"
+      ? (sortOrder === "asc" ? "Oldest First" : "Newest First")
+      : (sortOrder === "asc" ? "Title A–Z" : "Title Z–A");
     document.getElementById("shelf-sort-toggle").innerHTML =
-      "<span class=\"sort-arrow" + (sortOrder === "asc" ? " sort-arrow-asc" : "") + "\">➜</span> " +
-      (sortOrder === "asc" ? "Title A–Z" : "Title Z–A");
+      "<span class=\"sort-arrow" + (sortOrder === "asc" ? " sort-arrow-asc" : "") + "\">➜</span> " + sortLabel;
 
     var results = document.getElementById("shelf-results");
     results.innerHTML = "";
@@ -393,6 +478,11 @@
 
   document.getElementById("shelf-sort-toggle").addEventListener("click", function () {
     sortOrder = sortOrder === "asc" ? "desc" : "asc";
+    renderShelf();
+  });
+
+  document.getElementById("shelf-sort-field").addEventListener("change", function (e) {
+    sortField = e.target.value;
     renderShelf();
   });
 
