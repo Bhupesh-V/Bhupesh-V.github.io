@@ -20,16 +20,17 @@ permalink: /library/
     <datalist id="shelf-search-suggestions"></datalist>
     <div class="filter-group" id="status-filters"></div>
     <div class="filter-group">
-      <span class="filter-label">Genre</span>
+      <label class="filter-label" for="shelf-genre-select">Genre</label>
       <select id="shelf-genre-select" class="genre-select">
         <option value="all">All Genres</option>
       </select>
     </div>
-  </div>
-
-  <div id="shelf-stickies-section" hidden>
-    <h3 class="stickies-heading" id="shelf-stickies-heading"></h3>
-    <div id="shelf-stickies"></div>
+    <div class="filter-group">
+      <label class="filter-label" for="shelf-track-select">Track</label>
+      <select id="shelf-track-select" class="genre-select">
+        <option value="all">All Tracks</option>
+      </select>
+    </div>
   </div>
 
   <div id="shelf-results-count" class="results-count">
@@ -46,6 +47,17 @@ permalink: /library/
     </span>
   </div>
 
+  <div id="shelf-track-section" hidden>
+    <h3 class="stickies-heading" id="shelf-track-heading"></h3>
+    <p class="track-description" id="shelf-track-description" hidden></p>
+    <div id="shelf-track-path"></div>
+  </div>
+
+  <div id="shelf-stickies-section" hidden>
+    <h3 class="stickies-heading" id="shelf-stickies-heading"></h3>
+    <div id="shelf-stickies"></div>
+  </div>
+
   <div id="shelf-results"></div>
 </div>
 
@@ -54,7 +66,7 @@ permalink: /library/
     <input type="search" id="wishlist-search" class="search-input" placeholder="Search title or author…" list="wishlist-search-suggestions" autocomplete="off">
     <datalist id="wishlist-search-suggestions"></datalist>
     <div class="filter-group">
-      <span class="filter-label">Genre</span>
+      <label class="filter-label" for="wishlist-genre-select">Genre</label>
       <select id="wishlist-genre-select" class="genre-select">
         <option value="all">All Genres</option>
       </select>
@@ -75,6 +87,7 @@ permalink: /library/
 <script>
   window.BOOKSHELF_DATA = {{ site.data.bookshelf | jsonify }};
   window.WISHLIST_DATA = {{ site.data.wishlist | jsonify }};
+  window.TRACKS_DATA = {{ site.data.tracks | jsonify }};
 </script>
 <script src="{{ site.baseurl }}/js/render-blocks.js" defer></script>
 <script src="{{ site.baseurl }}/js/bookshelf.js" defer></script>

@@ -1,0 +1,39 @@
+# Track descriptions — companion to the `tracks` field in bookshelf.yml.
+# Each book's `tracks` list there references a track by `name`, and carries
+# its own `order` + `note` (this book's role within that track). Look up
+# that name here only for the track's overall shape/rationale — one row
+# per track, edited in one place, not duplicated across member books.
+#
+# Each entry:
+#   name:        required — must exactly match the `name` used in bookshelf.yml
+#   description: required — short label for the track's overall shape
+
+- name: Marxist Theory
+  description: "Chronological by original composition, 1848-1915."
+
+- name: Rosa Luxemburg Primer
+  description: "Chronological by original composition, 1900-1915."
+
+- name: Systems Thinking
+  description: "General to specific."
+
+- name: Systems Safety / STAMP
+  description: "General to specific."
+
+- name: Game Theory
+  description: "Accessible to classic to extension."
+
+- name: Anti-Colonial & Revolutionary Political Thought
+  description: "Theory, then history, then biography."
+
+- name: Indian Constitutional Thought
+  description: "Ideology, then analysis, then primary source."
+
+- name: Craft of Writing
+  description: "General to specific to hands-on."
+
+- name: Maths for the Victims of Industrialized Math Teachings
+  description: "Accessible to rigorous."
+
+- name: Economic Anthropology & Extraction
+  description: "Primer, then theory, then case study and framework, then closing critique."

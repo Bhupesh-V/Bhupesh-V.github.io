@@ -22,6 +22,18 @@
 #                on the Shelf tab. Leave unset for books with no particular
 #                order; numbers only need to be unique within a genre, not
 #                across the whole shelf.
+#   tracks:      optional — a list of curated reading-path memberships, each:
+#                  - name:  the track's label — look up _data/tracks.yml for
+#                           the track's overall description (edited once there,
+#                           not duplicated here).
+#                  - order: this book's position within THAT track (1 = first).
+#                           Unique within the track's name, not across the shelf.
+#                  - note:  this book's specific role/contribution within
+#                           THAT track (e.g. "Founding manifesto") — travels
+#                           with the book so it can't drift out of sync with
+#                           `order` the way a positional list elsewhere would.
+#                A book can belong to zero, one, or several tracks at once —
+#                independent of genre. Powers the "reading paths" UI.
 #   thoughts:    optional — personal notes on the book. Use `|` (not `>`) if
 #                you need more than one plain paragraph, so structure survives:
 #                  - a blank line starts a new paragraph
@@ -314,6 +326,7 @@
   author: Donella Meadows
   genre: Science
   year: 2008
+  tracks: [{name: "Systems Thinking", order: 1, note: "Accessible primer"}]
   status: read
   format: physical
   recommended: true
@@ -327,6 +340,7 @@
   author: Nancy Leveson & John Thomas
   genre: Technical
   year: 2018
+  tracks: [{name: "Systems Safety / STAMP", order: 3, note: "Hands-on application handbook"}]
   status: on_shelf
   format: physical
 
@@ -377,6 +391,7 @@
   author: Shibani Kinkar Chaube
   genre: Politics
   year: 2009
+  tracks: [{name: "Indian Constitutional Thought", order: 2, note: "Analysis of the resulting system in practice"}]
   status: read
   format: physical
   thoughts:
@@ -471,6 +486,7 @@
   author: Fritjof Capra and Pier Luigi Luisi
   genre: Science
   year: 2014
+  tracks: [{name: "Systems Thinking", order: 3, note: "Scientific theory of living systems"}]
   status: on_shelf
   format: digital
   recommended: false
@@ -576,6 +592,7 @@
   author: Nancy G. Leveson
   genre: Technical
   year: 2023
+  tracks: [{name: "Systems Safety / STAMP", order: 2, note: "Systems-theoretic reframing of safety as a control problem"}]
   status: on_shelf
   format: digital
   recommended: false
@@ -618,6 +635,7 @@
   author: Gerald Horne
   genre: History
   year: 2014
+  tracks: [{name: "Anti-Colonial & Revolutionary Political Thought", order: 4, note: "Historical case study: the American founding as counter-revolution"}]
   status: on_shelf
   format: digital
   recommended: false
@@ -652,7 +670,8 @@
   author: Steven Strogatz
   genre: Mathematics
   year: 2012
-  status: on_shelf
+  tracks: [{name: "Maths for the Victims of Industrialized Math Teachings", order: 2, note: "Broad accessible tour of math concepts"}]
+  status: reading
   format: digital
   recommended: false
 
@@ -660,6 +679,7 @@
   author: Steven Strogatz
   genre: Mathematics
   year: 2019
+  tracks: [{name: "Maths for the Victims of Industrialized Math Teachings", order: 3, note: "Narrower, deeper dive into calculus specifically"}]
   status: on_shelf
   format: digital
   recommended: false
@@ -708,6 +728,7 @@
   author: Edward Said
   genre: Philosophy
   year: 1978
+  tracks: [{name: "Anti-Colonial & Revolutionary Political Thought", order: 1, note: "Critical lens on colonial power"}]
   status: on_shelf
   format: digital
   recommended: false
@@ -732,6 +753,7 @@
   author: Ian Stewart
   genre: Mathematics
   year: 2006
+  tracks: [{name: "Maths for the Victims of Industrialized Math Teachings", order: 1, note: "Orientation: what it's like to think like a mathematician"}]
   status: on_shelf
   format: digital
   recommended: false
@@ -740,6 +762,7 @@
   author: Jordan Ellenberg
   genre: Mathematics
   year: 2014
+  tracks: [{name: "Maths for the Victims of Industrialized Math Teachings", order: 4, note: "Applying mathematical thinking to real-world reasoning"}]
   status: on_shelf
   format: digital
   recommended: false
@@ -750,6 +773,7 @@
   author: Brian Walker and David Salt
   genre: Science
   year: 2012
+  tracks: [{name: "Systems Thinking", order: 5, note: "Applied domain, in practice"}]
   status: on_shelf
   format: digital
   recommended: false
@@ -810,6 +834,7 @@
   author: Robert Axelrod
   genre: Economics
   year: 1984
+  tracks: [{name: "Game Theory", order: 3, note: "Extension explaining how cooperation evolves"}]
   status: on_shelf
   format: digital
   recommended: false
@@ -882,14 +907,16 @@
   author: George Saunders
   genre: Literary Criticism
   year: 2021
+  tracks: [{name: "Craft of Writing", order: 3, note: "Hands-on workshop applying those ideas through close reading"}]
   status: on_shelf
   format: digital
   recommended: false
 
 - title: Dependency Theories in Latin America
-  author: Andre Magnelli, Felipe Maia and Paulo Henrique Martins
+  author: "ed. Andre Magnelli, Felipe Maia and Paulo Henrique Martins"
   genre: Economics
-  year: 2025
+  year: 2024
+  tracks: [{name: "Economic Anthropology & Extraction", order: 5, note: "Framework: why that extraction pattern persists structurally"}]
   status: on_shelf
   format: digital
   recommended: false
@@ -906,6 +933,7 @@
   author: James Wood
   genre: Literary Criticism
   year: 2008
+  tracks: [{name: "Craft of Writing", order: 2, note: "Theory of craft specific to one form"}]
   status: on_shelf
   format: digital
   recommended: false
@@ -914,6 +942,7 @@
   author: Diana Montalion
   genre: Technical
   year: 2024
+  tracks: [{name: "Systems Thinking", order: 6, note: "Most specialized, domain-specific application"}]
   status: on_shelf
   format: digital
   recommended: false
@@ -922,6 +951,7 @@
   author: Karl Marx and Friedrich Engels
   genre: Politics
   year: 1848
+  tracks: [{name: "Marxist Theory", order: 1, note: "Founding manifesto"}]
   status: on_shelf
   format: digital
   recommended: false
@@ -938,6 +968,7 @@
   author: C. L. R. James
   genre: History
   year: 1938
+  tracks: [{name: "Anti-Colonial & Revolutionary Political Thought", order: 3, note: "Historical case study: the Haitian Revolution"}]
   status: on_shelf
   format: digital
   recommended: false
@@ -946,6 +977,7 @@
   author: Steven Pinker
   genre: Psychology
   year: 2014
+  tracks: [{name: "Craft of Writing", order: 1, note: "Broad coverage of clear prose"}]
   status: on_shelf
   format: digital
   recommended: false
@@ -954,6 +986,7 @@
   author: John Gall
   genre: Science
   year: 2002
+  tracks: [{name: "Systems Thinking", order: 2, note: "Aphoristic foundational text"}]
   status: on_shelf
   format: digital
   recommended: false
@@ -962,6 +995,7 @@
   author: Thomas C. Schelling
   genre: Economics
   year: 1960
+  tracks: [{name: "Game Theory", order: 2, note: "Classic applying the ideas to bargaining and conflict"}]
   status: on_shelf
   format: digital
   recommended: false
@@ -970,6 +1004,7 @@
   author: Presh Talwalkar
   genre: Mathematics
   year: 2014
+  tracks: [{name: "Game Theory", order: 1, note: "Modern primer on the basics"}]
   status: on_shelf
   format: digital
   recommended: false
@@ -986,6 +1021,7 @@
   author: Nancy G. Leveson
   genre: Technical
   year: 2011
+  tracks: [{name: "Systems Safety / STAMP", order: 1, note: "Classical safety-engineering foundations"}]
   status: on_shelf
   format: digital
   recommended: false
@@ -1018,6 +1054,7 @@
   author: Stephen T. Ziliak and Deirdre N. McCloskey
   genre: Mathematics
   year: 2008
+  tracks: [{name: "Maths for the Victims of Industrialized Math Teachings", order: 5, note: "Critical turn: a methodological critique of statistical malpractice"}]
   status: on_shelf
   format: digital
   recommended: false
@@ -1058,6 +1095,7 @@
   author: Bhagat Singh
   genre: Politics
   year: 1930
+  tracks: [{name: "Anti-Colonial & Revolutionary Political Thought", order: 6, note: "Regional focus: religion and the Indian independence movement"}]
   status: read
   format: digital
   recommended: false
@@ -1066,6 +1104,7 @@
   author: B.R. Ambedkar
   genre: Politics
   year: 2014
+  tracks: [{name: "Anti-Colonial & Revolutionary Political Thought", order: 5, note: "Regional focus: caste in India"}, {name: "Indian Constitutional Thought", order: 1, note: "Critique of the old social order"}]
   status: on_shelf
   format: digital
   recommended: false
@@ -1074,6 +1113,7 @@
   author: Jon Lee Anderson
   genre: History
   year: 1997
+  tracks: [{name: "Anti-Colonial & Revolutionary Political Thought", order: 7, note: "Closing biography"}]
   status: on_shelf
   format: digital
   recommended: false
@@ -1143,9 +1183,9 @@
   recommended: false
 
 - title: "The Climate Crisis: South African and Global Democratic Eco-Socialist Alternatives"
-  author: Vishwas Satgar
+  author: "ed. Vishwas Satgar"
   genre: Climate
-  year: 2023
+  year: 2018
   status: on_shelf
   format: digital
   recommended: false
@@ -1170,6 +1210,7 @@
   author: Eduardo Galeano
   genre: Economics
   year: 1971
+  tracks: [{name: "Economic Anthropology & Extraction", order: 4, note: "Case study: centuries of extraction in a real region"}]
   status: on_shelf
   format: digital
   recommended: false
@@ -1194,6 +1235,7 @@
   author: Andrew Leigh
   genre: Economics
   year: 2024
+  tracks: [{name: "Economic Anthropology & Extraction", order: 1, note: "Primer: broad economic history orientation"}]
   status: on_shelf
   format: digital
   recommended: false
@@ -1202,6 +1244,7 @@
   author: Frantz Fanon
   genre: Politics
   year: 1961
+  tracks: [{name: "Anti-Colonial & Revolutionary Political Thought", order: 2, note: "Theory of decolonization"}]
   status: on_shelf
   format: digital
   recommended: false
@@ -1210,6 +1253,7 @@
   author: Ali Kadri
   genre: Economics
   year: 2023
+  tracks: [{name: "Economic Anthropology & Extraction", order: 6, note: "Capstone critique: accumulation as organized waste"}]
   status: on_shelf
   format: digital
   recommended: false
@@ -1218,6 +1262,7 @@
   author: Government of India, Ministry of Law and Justice, Legislative Department
   genre: Politics
   year: 2026
+  tracks: [{name: "Indian Constitutional Thought", order: 3, note: "The constitution itself"}]
   status: on_shelf
   format: digital
   recommended: false
@@ -1226,6 +1271,7 @@
   author: Daniel J. Velleman
   genre: Mathematics
   year: 2019
+  tracks: [{name: "Maths for the Victims of Industrialized Math Teachings", order: 6, note: "Most technical: hands-on rigorous proof-writing"}]
   status: on_shelf
   format: digital
   recommended: false
@@ -1328,3 +1374,70 @@
   status: on_shelf
   format: digital
   recommended: false
+
+- title: "Debt - Updated and Expanded: The First 5,000 Years"
+  author: David Graeber
+  genre: Economics
+  year: 2011
+  tracks: [{name: "Economic Anthropology & Extraction", order: 3, note: "Expansion: gift-obligation reframed as the origin of debt"}]
+  status: on_shelf
+  format: digital
+  recommended: false
+
+- title: The Gift
+  author: Marcel Mauss
+  genre: Economics
+  year: 1925
+  tracks: [{name: "Economic Anthropology & Extraction", order: 2, note: "Foundation: gift exchange as binding social obligation"}]
+  status: on_shelf
+  format: digital
+  recommended: false
+
+- title: Reform or Revolution
+  author: Rosa Luxemburg
+  genre: Politics
+  tracks: [{name: "Marxist Theory", order: 2, note: "Strategy"}, {name: "Rosa Luxemburg Primer", order: 1, note: "Strategy"}]
+  status: on_shelf
+  format: digital
+  recommended: false
+
+- title: The Mass Strike
+  author: Rosa Luxemburg
+  genre: Politics
+  tracks: [{name: "Marxist Theory", order: 3, note: "Tactics"}, {name: "Rosa Luxemburg Primer", order: 2, note: "Tactics"}]
+  status: on_shelf
+  format: digital
+  recommended: false
+
+- title: The Accumulation of Capital
+  author: Rosa Luxemburg
+  genre: Economics
+  tracks: [{name: "Marxist Theory", order: 4, note: "Economic theory"}, {name: "Rosa Luxemburg Primer", order: 3, note: "Economic theory"}]
+  status: on_shelf
+  format: digital
+  recommended: false
+
+- title: The Russian Revolution
+  author: Rosa Luxemburg
+  genre: Politics
+  tracks: [{name: "Marxist Theory", order: 5, note: "Critique of a live historical event"}, {name: "Rosa Luxemburg Primer", order: 4, note: "Critique of revolution"}]
+  status: on_shelf
+  format: digital
+  recommended: false
+
+- title: "The Mass Strike, the Political Party and the Trade Unions, and the Junius Pamphlet"
+  author: Rosa Luxemburg
+  genre: Politics
+  tracks: [{name: "Marxist Theory", order: 6, note: "Closing retrospective anthology"}, {name: "Rosa Luxemburg Primer", order: 5, note: "Closing anthology pairing an earlier essay with a later wartime pamphlet"}]
+  status: on_shelf
+  format: digital
+  recommended: false
+
+- title: Resilience Thinking
+  author: Brian Walker and David Salt
+  genre: Science
+  tracks: [{name: "Systems Thinking", order: 4, note: "Applied domain, in theory"}]
+  status: on_shelf
+  format: digital
+  recommended: false
+
