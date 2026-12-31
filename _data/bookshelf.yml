@@ -670,7 +670,7 @@
   author: Steven Strogatz
   genre: Mathematics
   year: 2012
-  tracks: [{name: "Maths for the Victims of Industrialized Math Teachings", order: 2, note: "Broad accessible tour of math concepts"}]
+  tracks: [{name: "Maths for the Victims of Industrialized Math Teachings", order: 3, note: "Broad accessible tour of math concepts"}]
   status: reading
   format: digital
   recommended: false
@@ -679,7 +679,7 @@
   author: Steven Strogatz
   genre: Mathematics
   year: 2019
-  tracks: [{name: "Maths for the Victims of Industrialized Math Teachings", order: 3, note: "Narrower, deeper dive into calculus specifically"}]
+  tracks: [{name: "Maths for the Victims of Industrialized Math Teachings", order: 4, note: "Narrower, deeper dive into calculus specifically"}]
   status: on_shelf
   format: digital
   recommended: false
@@ -753,7 +753,7 @@
   author: Ian Stewart
   genre: Mathematics
   year: 2006
-  tracks: [{name: "Maths for the Victims of Industrialized Math Teachings", order: 1, note: "Orientation: what it's like to think like a mathematician"}]
+  tracks: [{name: "Maths for the Victims of Industrialized Math Teachings", order: 2, note: "Orientation: what it's like to think like a mathematician"}]
   status: on_shelf
   format: digital
   recommended: false
@@ -762,7 +762,7 @@
   author: Jordan Ellenberg
   genre: Mathematics
   year: 2014
-  tracks: [{name: "Maths for the Victims of Industrialized Math Teachings", order: 4, note: "Applying mathematical thinking to real-world reasoning"}]
+  tracks: [{name: "Maths for the Victims of Industrialized Math Teachings", order: 5, note: "Applying mathematical thinking to real-world reasoning"}]
   status: on_shelf
   format: digital
   recommended: false
@@ -897,7 +897,7 @@
 
 - title: The Surprising Power of Liberating Structures
   author: Henri Lipmanowicz and Keith McCandless
-  genre: Self-help
+  genre: Business
   year: 2014
   status: on_shelf
   format: digital
@@ -916,7 +916,7 @@
   author: "ed. Andre Magnelli, Felipe Maia and Paulo Henrique Martins"
   genre: Economics
   year: 2024
-  tracks: [{name: "Economic Anthropology & Extraction", order: 5, note: "Framework: why that extraction pattern persists structurally"}]
+  tracks: [{name: "Economic Anthropology & Extraction", order: 6, note: "Framework: why that extraction pattern persists structurally"}]
   status: on_shelf
   format: digital
   recommended: false
@@ -1028,7 +1028,7 @@
 
 - title: "Easy Spanish Step-by-Step: Mastering High-Frequency Grammar"
   author: Barbara Bregstein
-  genre: Self-help
+  genre: Language
   year: 2005
   status: on_shelf
   format: digital
@@ -1054,7 +1054,7 @@
   author: Stephen T. Ziliak and Deirdre N. McCloskey
   genre: Mathematics
   year: 2008
-  tracks: [{name: "Maths for the Victims of Industrialized Math Teachings", order: 5, note: "Critical turn: a methodological critique of statistical malpractice"}]
+  tracks: [{name: "Maths for the Victims of Industrialized Math Teachings", order: 6, note: "Critical turn: a methodological critique of statistical malpractice"}]
   status: on_shelf
   format: digital
   recommended: false
@@ -1176,7 +1176,7 @@
 
 - title: "Madrigal's Magic Key to Spanish: A Creative and Proven Approach"
   author: Margarita Madrigal and Andy Warhol
-  genre: Self-help
+  genre: Language
   year: 2001
   status: on_shelf
   format: digital
@@ -1210,7 +1210,7 @@
   author: Eduardo Galeano
   genre: Economics
   year: 1971
-  tracks: [{name: "Economic Anthropology & Extraction", order: 4, note: "Case study: centuries of extraction in a real region"}]
+  tracks: [{name: "Economic Anthropology & Extraction", order: 5, note: "Case study: centuries of extraction in a real region"}]
   status: on_shelf
   format: digital
   recommended: false
@@ -1225,7 +1225,7 @@
 
 - title: "The ONE Thing: The Surprisingly Simple Truth Behind Extraordinary Results"
   author: Gary Keller and Jay Papasan
-  genre: Self-help
+  genre: Business
   year: 2013
   status: on_shelf
   format: digital
@@ -1235,7 +1235,7 @@
   author: Andrew Leigh
   genre: Economics
   year: 2024
-  tracks: [{name: "Economic Anthropology & Extraction", order: 1, note: "Primer: broad economic history orientation"}]
+  tracks: [{name: "Economic Anthropology & Extraction", order: 2, note: "Primer: broad economic history orientation"}]
   status: on_shelf
   format: digital
   recommended: false
@@ -1253,7 +1253,7 @@
   author: Ali Kadri
   genre: Economics
   year: 2023
-  tracks: [{name: "Economic Anthropology & Extraction", order: 6, note: "Capstone critique: accumulation as organized waste"}]
+  tracks: [{name: "Economic Anthropology & Extraction", order: 7, note: "Capstone critique: accumulation as organized waste"}]
   status: on_shelf
   format: digital
   recommended: false
@@ -1271,7 +1271,7 @@
   author: Daniel J. Velleman
   genre: Mathematics
   year: 2019
-  tracks: [{name: "Maths for the Victims of Industrialized Math Teachings", order: 6, note: "Most technical: hands-on rigorous proof-writing"}]
+  tracks: [{name: "Maths for the Victims of Industrialized Math Teachings", order: 7, note: "Most technical: hands-on rigorous proof-writing"}]
   status: on_shelf
   format: digital
   recommended: false
@@ -1379,7 +1379,7 @@
   author: David Graeber
   genre: Economics
   year: 2011
-  tracks: [{name: "Economic Anthropology & Extraction", order: 3, note: "Expansion: gift-obligation reframed as the origin of debt"}]
+  tracks: [{name: "Economic Anthropology & Extraction", order: 4, note: "Expansion: gift-obligation reframed as the origin of debt"}]
   status: on_shelf
   format: digital
   recommended: false
@@ -1388,7 +1388,7 @@
   author: Marcel Mauss
   genre: Economics
   year: 1925
-  tracks: [{name: "Economic Anthropology & Extraction", order: 2, note: "Foundation: gift exchange as binding social obligation"}]
+  tracks: [{name: "Economic Anthropology & Extraction", order: 3, note: "Foundation: gift exchange as binding social obligation"}]
   status: on_shelf
   format: digital
   recommended: false
@@ -1437,6 +1437,66 @@
   author: Brian Walker and David Salt
   genre: Science
   tracks: [{name: "Systems Thinking", order: 4, note: "Applied domain, in theory"}]
+  status: on_shelf
+  format: digital
+  recommended: false
+
+- title: "Contingency, Irony, and Solidarity"
+  author: Richard Rorty
+  genre: Philosophy
+  year: 1989
+  queue: 17
+  status: on_shelf
+  format: digital
+  recommended: false
+
+- title: "Shape: The Hidden Geometry of Information, Biology, Strategy, Democracy, and Everything Else"
+  author: Jordan Ellenberg
+  genre: Mathematics
+  year: 2021
+  tracks: [{name: "Maths for the Victims of Industrialized Math Teachings", order: 8, note: "Later, broader extension of the same author's approach to mathematical thinking"}]
+  status: on_shelf
+  format: digital
+  recommended: false
+
+- title: The Idiot
+  author: Fyodor Dostoevsky
+  genre: Fiction
+  year: 1869
+  status: on_shelf
+  format: digital
+  recommended: false
+
+- title: The Invention of Tradition
+  author: E. J. Hobsbawm
+  genre: History
+  year: 1983
+  status: on_shelf
+  format: digital
+  recommended: false
+
+- title: The Presentation of Self in Everyday Life
+  author: Erving Goffman
+  genre: Psychology
+  year: 1959
+  status: on_shelf
+  format: digital
+  recommended: false
+
+- title: The Theory of the Leisure Class
+  author: Thorstein Veblen
+  genre: Economics
+  year: 1899
+  tracks: [{name: "Economic Anthropology & Extraction", order: 1, note: "Origin: status-driven consumption as the root motive for extraction"}]
+  status: on_shelf
+  format: digital
+  recommended: false
+
+- title: "The Ultimate Neurodivergent Math Odyssey: Pre-K to PhD"
+  author: Hikari Hawking
+  genre: Mathematics
+  year: 2026
+  tracks: [{name: "Maths for the Victims of Industrialized Math Teachings", order: 1, note: "Most foundational, broadest on-ramp (Pre-K to PhD framing)"}]
   status: on_shelf
   format: digital
   recommended: false
