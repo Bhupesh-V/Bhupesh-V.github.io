@@ -32,8 +32,14 @@
 - name: Craft of Writing
   description: "General to specific to hands-on."
 
-- name: Maths for the Victims of Industrialized Math Teachings
+- name: Fixing Math Trauma
   description: "Accessible to rigorous."
 
 - name: Economic Anthropology & Extraction
   description: "Primer, then theory, then case study and framework, then closing critique."
+
+- name: Epistemologies of Ignorance
+  description: "Framework, then philosophy, then economics and law, then human impact."
+
+- name: Anarchist Mechanics
+  description: "Orientation, then foundational classics, then practice, then organizational history, then a case study, then contemporary theory, then synthesis."

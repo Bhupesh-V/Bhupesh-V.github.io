@@ -670,7 +670,6 @@
   author: Steven Strogatz
   genre: Mathematics
   year: 2012
-  tracks: [{name: "Maths for the Victims of Industrialized Math Teachings", order: 3, note: "Broad accessible tour of math concepts"}]
   status: reading
   format: digital
   recommended: false
@@ -679,7 +678,7 @@
   author: Steven Strogatz
   genre: Mathematics
   year: 2019
-  tracks: [{name: "Maths for the Victims of Industrialized Math Teachings", order: 4, note: "Narrower, deeper dive into calculus specifically"}]
+  tracks: [{name: "Fixing Math Trauma", order: 3, note: "Narrower, deeper dive into calculus specifically"}]
   status: on_shelf
   format: digital
   recommended: false
@@ -753,7 +752,7 @@
   author: Ian Stewart
   genre: Mathematics
   year: 2006
-  tracks: [{name: "Maths for the Victims of Industrialized Math Teachings", order: 2, note: "Orientation: what it's like to think like a mathematician"}]
+  tracks: [{name: "Fixing Math Trauma", order: 2, note: "Orientation: what it's like to think like a mathematician"}]
   status: on_shelf
   format: digital
   recommended: false
@@ -762,7 +761,7 @@
   author: Jordan Ellenberg
   genre: Mathematics
   year: 2014
-  tracks: [{name: "Maths for the Victims of Industrialized Math Teachings", order: 5, note: "Applying mathematical thinking to real-world reasoning"}]
+  tracks: [{name: "Fixing Math Trauma", order: 4, note: "Applying mathematical thinking to real-world reasoning"}]
   status: on_shelf
   format: digital
   recommended: false
@@ -1054,7 +1053,7 @@
   author: Stephen T. Ziliak and Deirdre N. McCloskey
   genre: Mathematics
   year: 2008
-  tracks: [{name: "Maths for the Victims of Industrialized Math Teachings", order: 6, note: "Critical turn: a methodological critique of statistical malpractice"}]
+  tracks: [{name: "Fixing Math Trauma", order: 5, note: "Critical turn: a methodological critique of statistical malpractice"}]
   status: on_shelf
   format: digital
   recommended: false
@@ -1271,7 +1270,7 @@
   author: Daniel J. Velleman
   genre: Mathematics
   year: 2019
-  tracks: [{name: "Maths for the Victims of Industrialized Math Teachings", order: 7, note: "Most technical: hands-on rigorous proof-writing"}]
+  tracks: [{name: "Fixing Math Trauma", order: 6, note: "Most technical: hands-on rigorous proof-writing"}]
   status: on_shelf
   format: digital
   recommended: false
@@ -1454,7 +1453,7 @@
   author: Jordan Ellenberg
   genre: Mathematics
   year: 2021
-  tracks: [{name: "Maths for the Victims of Industrialized Math Teachings", order: 8, note: "Later, broader extension of the same author's approach to mathematical thinking"}]
+  tracks: [{name: "Fixing Math Trauma", order: 7, note: "Later, broader extension of the same author's approach to mathematical thinking"}]
   status: on_shelf
   format: digital
   recommended: false
@@ -1496,7 +1495,115 @@
   author: Hikari Hawking
   genre: Mathematics
   year: 2026
-  tracks: [{name: "Maths for the Victims of Industrialized Math Teachings", order: 1, note: "Most foundational, broadest on-ramp (Pre-K to PhD framing)"}]
+  tracks: [{name: "Fixing Math Trauma", order: 1, note: "Most foundational, broadest on-ramp (Pre-K to PhD framing)"}]
+  status: on_shelf
+  format: digital
+  recommended: false
+
+- title: "Epistemic Injustice: Power and the Ethics of Knowing"
+  author: Miranda Fricker
+  genre: Philosophy
+  year: 2007
+  tracks: [{name: "Epistemologies of Ignorance", order: 4, note: "The human impact: how power determines whose knowledge counts and whose voice gets silenced"}]
+  status: on_shelf
+  format: digital
+  recommended: false
+
+- title: "Agnotology: The Making and Unmaking of Ignorance"
+  author: Robert N. Proctor and Londa Schiebinger
+  genre: Philosophy
+  year: 2008
+  tracks: [{name: "Epistemologies of Ignorance", order: 1, note: "The framework: how ignorance is actively engineered and categorized"}]
+  status: on_shelf
+  format: digital
+  recommended: false
+
+- title: The Racial Contract
+  author: Charles W. Mills
+  genre: Philosophy
+  year: 1997
+  tracks: [{name: "Epistemologies of Ignorance", order: 2, note: "The philosophy: how structural blind spots get baked into collective memory and social norms (see also Mills' 2007 essay \"White Ignorance\")"}]
+  status: on_shelf
+  format: digital
+  recommended: false
+
+- title: The Unknowers
+  author: Linsey McGoey
+  genre: Philosophy
+  year: 2019
+  tracks: [{name: "Epistemologies of Ignorance", order: 3, note: "The economics & law: how modern institutions profit from \"strategic ignorance\" and plausible deniability"}]
+  status: on_shelf
+  format: digital
+  recommended: false
+
+- title: "Demanding the Impossible: A History of Anarchism"
+  author: Peter Marshall
+  genre: History
+  year: 2010
+  tracks: [{name: "Anarchist Mechanics", order: 1, note: "Orientation: a broad history of the whole tradition"}]
+  status: on_shelf
+  format: digital
+  recommended: false
+
+- title: The Conquest of Bread
+  author: Peter Kropotkin
+  genre: Economics
+  year: 1892
+  tracks: [{name: "Anarchist Mechanics", order: 2, note: "Foundational classic: anarchist-communist economics"}]
+  status: on_shelf
+  format: digital
+  recommended: false
+
+- title: Anarchism and Other Essays
+  author: Emma Goldman
+  genre: Politics
+  year: 1910
+  tracks: [{name: "Anarchist Mechanics", order: 3, note: "Foundational classic: a different branch and voice"}]
+  status: on_shelf
+  format: digital
+  recommended: false
+
+- title: Anarchy in Action
+  author: Colin Ward
+  genre: Politics
+  year: 1973
+  tracks: [{name: "Anarchist Mechanics", order: 4, note: "Practice: anarchism applied to everyday life"}]
+  status: on_shelf
+  format: digital
+  recommended: false
+
+- title: "Facing the Enemy: A History of Anarchist Organization from Proudhon to May 1968"
+  author: Alexandre Skirda
+  genre: History
+  year: 2002
+  tracks: [{name: "Anarchist Mechanics", order: 5, note: "Organizational history: internal debates from Proudhon to 1968"}]
+  status: on_shelf
+  format: digital
+  recommended: false
+
+- title: "Ready for Revolution: The CNT Defense Committees in Barcelona, 1933-1938"
+  author: Agustín Guillamón
+  genre: History
+  year: 2014
+  tracks: [{name: "Anarchist Mechanics", order: 6, note: "Case study: one city's defense committees in a real revolution"}]
+  status: on_shelf
+  format: digital
+  recommended: false
+
+- title: "Beyond State, Power, and Violence"
+  author: Abdullah Öcalan
+  genre: Politics
+  year: 2023
+  tracks: [{name: "Anarchist Mechanics", order: 7, note: "Contemporary theory: a living revolutionary movement's framework"}]
+  status: on_shelf
+  format: digital
+  recommended: false
+
+- title: "Neither Vertical Nor Horizontal: A Theory of Political Organisation"
+  author: Rodrigo Nunes
+  genre: Politics
+  year: 2021
+  tracks: [{name: "Anarchist Mechanics", order: 8, note: "Synthesis: reconciling the organizational debates that came before"}]
   status: on_shelf
   format: digital
   recommended: false
