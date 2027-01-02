@@ -143,71 +143,10 @@
     wrap.appendChild(scroller);
   }
 
-  // --- Up Next stickies ---
-
-  // Groups on_shelf books that carry a `queue` number by genre, sorted by
-  // that number within each genre. Books without a queue number sit out —
-  // this board is only for titles with a deliberate read-next order.
-  function stickiesByGenre() {
-    var byGenre = {};
-    SHELF.forEach(function (book) {
-      if (book.status !== "on_shelf" || !book.queue) return;
-      (byGenre[book.genre] = byGenre[book.genre] || []).push(book);
-    });
-    Object.keys(byGenre).forEach(function (genre) {
-      byGenre[genre].sort(function (a, b) { return a.queue - b.queue; });
-    });
-    return byGenre;
-  }
-
-  function stickyNote(book) {
-    var note = document.createElement("div");
-    note.className = "sticky-note";
-
-    var index = document.createElement("span");
-    index.className = "sticky-index";
-    index.textContent = "#" + book.queue;
-    note.appendChild(index);
-
-    var title = document.createElement("div");
-    title.className = "sticky-title";
-    title.textContent = book.title;
-    note.appendChild(title);
-
-    var author = document.createElement("div");
-    author.className = "sticky-author";
-    author.textContent = book.author;
-    note.appendChild(author);
-
-    return note;
-  }
-
-  // Only shows once a specific genre is picked — there's no point surfacing
-  // a read-next order across genres the user hasn't committed to browsing.
-  function renderStickies() {
-    var section = document.getElementById("shelf-stickies-section");
-    var container = document.getElementById("shelf-stickies");
-    container.innerHTML = "";
-
-    var books = selectedShelfGenre === "all" ? null : stickiesByGenre()[selectedShelfGenre];
-    if (!books || !books.length) {
-      section.hidden = true;
-      return;
-    }
-
-    section.hidden = false;
-    document.getElementById("shelf-stickies-heading").textContent = "📌 Up Next in " + selectedShelfGenre;
-
-    var row = document.createElement("div");
-    row.className = "sticky-row";
-    books.forEach(function (book) { row.appendChild(stickyNote(book)); });
-    container.appendChild(row);
-  }
-
   // --- Track path ---
 
-  // Unlike the per-genre queue, a track includes books at every status —
-  // the point is to see progress through a curated path, not just what's left.
+  // A track includes books at every status, not just unread ones — the
+  // point is to see progress through a curated path, not just what's left.
   function booksInTrack(trackName) {
     return SHELF
       .filter(function (b) { return hasTrack(b, trackName); })
@@ -482,7 +421,6 @@
 
   function renderShelf() {
     renderShelfFilters();
-    renderStickies();
     renderTrackPath();
     updateUrl();
 

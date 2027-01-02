@@ -16,12 +16,6 @@
 #   status:      required — one of: on_shelf | reading | read
 #   format:      required — one of: physical | digital
 #   recommended: optional — true to flag as a recommended read
-#   queue:       optional — only meaningful on status: on_shelf books. A
-#                small integer giving this book's read-next order within its
-#                genre (1 = read first). Powers the "Up Next" stickies board
-#                on the Shelf tab. Leave unset for books with no particular
-#                order; numbers only need to be unique within a genre, not
-#                across the whole shelf.
 #   tracks:      optional — a list of curated reading-path memberships, each:
 #                  - name:  the track's label — look up _data/tracks.yml for
 #                           the track's overall description (edited once there,
@@ -503,7 +497,6 @@
   author: Frances Howard-Snyder, Daniel Howard-Snyder, and Ryan Wasserman
   genre: Philosophy
   year: 1994
-  queue: 2
   status: on_shelf
   format: digital
   recommended: false
@@ -1279,7 +1272,6 @@
   author: Gilbert Harman and Judith Jarvis Thomson
   genre: Philosophy
   year: 1996
-  queue: 12
   status: on_shelf
   format: digital
   recommended: false
@@ -1288,7 +1280,6 @@
   author: Nolen Gertz
   genre: Philosophy
   year: 2019
-  queue: 5
   status: on_shelf
   format: digital
   recommended: false
@@ -1297,7 +1288,6 @@
   author: Ludwig Wittgenstein
   genre: Philosophy
   year: 1969
-  queue: 15
   status: on_shelf
   format: digital
   recommended: false
@@ -1306,7 +1296,6 @@
   author: Brand Blanshard
   genre: Philosophy
   year: 1969
-  queue: 1
   status: on_shelf
   format: digital
   recommended: false
@@ -1315,7 +1304,6 @@
   author: Richard Rorty
   genre: Philosophy
   year: 1999
-  queue: 8
   status: on_shelf
   format: digital
   recommended: false
@@ -1324,7 +1312,6 @@
   author: Epicurus
   genre: Philosophy
   year: 2012
-  queue: 4
   status: on_shelf
   format: digital
   recommended: false
@@ -1333,7 +1320,6 @@
   author: Friedrich Nietzsche
   genre: Philosophy
   year: 1872
-  queue: 13
   status: on_shelf
   format: digital
   recommended: false
@@ -1342,7 +1328,6 @@
   author: Plato
   genre: Philosophy
   year: 2010
-  queue: 9
   status: on_shelf
   format: digital
   recommended: false
@@ -1351,7 +1336,6 @@
   author: Peter Singer
   genre: Philosophy
   year: 2009
-  queue: 7
   status: on_shelf
   format: digital
   recommended: false
@@ -1360,7 +1344,6 @@
   author: Simone Weil
   genre: Philosophy
   year: 2021
-  queue: 11
   status: on_shelf
   format: digital
   recommended: false
@@ -1369,7 +1352,6 @@
   author: Mircea Eliade
   genre: Philosophy
   year: 1959
-  queue: 10
   status: on_shelf
   format: digital
   recommended: false
@@ -1444,7 +1426,6 @@
   author: Richard Rorty
   genre: Philosophy
   year: 1989
-  queue: 17
   status: on_shelf
   format: digital
   recommended: false
